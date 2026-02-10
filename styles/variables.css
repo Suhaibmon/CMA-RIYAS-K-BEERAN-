@@ -1,28 +1,35 @@
 :root {
-    /* Colors */
-    --color-primary: #0f172a; /* Deep Royal Navy */
-    --color-primary-light: #1e293b;
-    --color-accent: #d4af37; /* Metallic Gold */
-    --color-accent-hover: #b5952f;
-    --color-text-main: #334155;
-    --color-text-light: #64748b;
+    /* Colors - Reinvigorated for a more premium feel */
+    --color-primary: #0a1128;
+    /* Midnight Navy */
+    --color-primary-light: #162447;
+    --color-accent: #c5a059;
+    /* Sophisticated Champagne Gold */
+    --color-accent-hover: #b08d48;
+    --color-text-main: #1f2937;
+    --color-text-light: #4b5563;
     --color-white: #ffffff;
-    --color-off-white: #f8fafc;
-    --color-card-bg: #ffffff;
-    
+    --color-off-white: #f3f4f6;
+    --color-card-bg: rgba(255, 255, 255, 0.8);
+
+    /* Glassmorphism */
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --glass-blur: 12px;
+
     /* Typography */
     --font-heading: 'Playfair Display', serif;
     --font-body: 'Inter', sans-serif;
-    
+
     /* Spacing */
     --container-width: 1200px;
-    --section-padding: 5rem 2rem;
-    
+    --section-padding: 6rem 2rem;
+
     /* Effects */
-    --shadow-sm: 0 4px 6px -1px rgb(0 0 0 / 0.1);
-    --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.1);
-    --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.1);
-    --transition-fast: 0.3s ease;
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+    --transition-fast: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 html {
@@ -40,7 +47,12 @@ body {
 }
 
 /* Typography Defaults */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: var(--font-heading);
     color: var(--color-primary);
     margin-bottom: 1rem;
